@@ -1,30 +1,30 @@
 export const generalData = {
-  name: "John Doe",
-  avatar: "https://github.com/ibelick.png",
+  name: "Cookie Monster",
+  avatar: "https://img.icons8.com/?size=100&id=ED2NwVcOM2F6&format=png&color=000000",
   jobTitle: "Senior Front-End Developer",
-  website: "https://www.julienthibeaut.xyz",
+  website: "https://en.wikipedia.org/wiki/Cookie_Monster",
   about:
-    "Hey there! I'm John, a senior front-end developer with 10 years of experience in web development.",
+    "Me want cookie!",
   contacts: [
     {
       label: "Email",
-      value: "john.doe@gmail.com",
-      href: "mailto:john.doe@gmail.com",
+      value: "cookie.monster@gmail.com",
+      href: "mailto:cookie.monster@gmail.com",
     },
     {
       label: "Twitter",
-      value: "ibelick",
-      href: "https://twitter.com/ibelick",
+      value: "cookie_monster",
+      href: "https://twitter.com/cookie_monster",
     },
     {
       label: "Github",
-      value: "ibelick",
-      href: "https://github.com/ibelick",
+      value: "cookie_monster",
+      href: "https://github.com/cookie_monster",
     },
     {
       label: "Read.CV",
-      value: "ibelick",
-      href: "https://read.cv/ibelick",
+      value: "cookie_monster",
+      href: "https://read.cv/cookie_monster",
     },
   ],
 };
